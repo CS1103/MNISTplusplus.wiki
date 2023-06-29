@@ -9,3 +9,4 @@ In this project, we tackle the challenging task of digit recognition using neura
 ## Getting Started
 
 1. [What is MNIST?](https://github.com/CS1103/MNISTplusplus/wiki/mnist): A brief introduction to the MNIST dataset.
+2. 

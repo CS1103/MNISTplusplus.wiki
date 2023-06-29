@@ -26,13 +26,13 @@ There be different IA methods used to detect the digits, but the most common one
 
 ## Loading the Data
 
-MNIST data is typically stored in a byte format that needs to be read and converted into images and labels that we can use in our machine learning models. In our project, we use the `MNIST Reader` to load this data and convert it into a usable format. You can find more information about how we do this on the [MNIST Reader](https://github.com/user/MNISTplusplus/wiki/MNIST-Reader) page.
+MNIST data is typically stored in a byte format that needs to be read and converted into images and labels that we can use in our machine learning models. In our project, we use the `MNIST Reader` to load this data and convert it into a usable format. You can find more information about how we do this on the [MNIST Reader](https://github.com/user/MNISTplusplus/wiki/reader) page.
 
 ## Use in MNIST++
 
 In the MNIST++ project, we use this dataset as the basis for our digit recognition system. We use the training images to train our neural network, and then use the test images to evaluate the performance of our network. 
 
-The dataset is first preprocessed using our `Digit Image Processing` module to normalize the pixel values and possibly perform other transformations. You can find more about how we process our images on the [Digit Image Processing]() page.
+The dataset is first preprocessed using our `Digit Image Processing` module to normalize the pixel values and possibly perform other transformations. You can find more about how we process our images on the [Digit Image Processing](https://github.com/user/MNISTplusplus/wiki/digit) page.
 
 The processed data is then fed into our `Neural Network` where we use the Backpropagation algorithm to adjust the weights of the network based on the error of the output. You can read more about this on our [Neural Network Implementation]() page.
 
