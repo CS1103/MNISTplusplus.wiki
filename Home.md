@@ -4,7 +4,7 @@ This is the official Wiki for the MNIST++ project, an initiative developed by st
 
 ## Project Overview
 
-In this project, we tackle the challenging task of digit recognition using neural networks and the widely-used MNIST dataset. We approach this problem by designing, implementing, and testing a neural network in C++. To see a high-level view of the project, please visit our [Project Overview](https://github.com/user/MNISTplusplus/wiki/Project-Overview) page.
+In this project, we tackle the challenging task of digit recognition using neural networks and the widely-used MNIST dataset. We approach this problem by designing, implementing, and testing a neural network in C++. To see a high-level view of the project, please visit our [Web Experiencie](https://github.com/CS1103/MNISTplusplus) page.
 
 ## Getting Started
 
