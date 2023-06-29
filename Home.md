@@ -8,12 +8,4 @@ In this project, we tackle the challenging task of digit recognition using neura
 
 ## Getting Started
 
-1. [MNIST Dataset](https://github.com/user/MNISTplusplus/wiki/MNIST-Dataset): Understand the MNIST dataset that we use as the basis for our digit recognition.
-2. [Digit Image Processing](https://github.com/user/MNISTplusplus/wiki/Digit-Image-Processing): Learn about how we process and handle digit images.
-3. [Matrix Operations](https://github.com/user/MNISTplusplus/wiki/Matrix-Operations): A deep dive into the matrix operations that are essential for our neural network.
-4. [MNIST Reader](https://github.com/user/MNISTplusplus/wiki/MNIST-Reader): Discover how we read and parse the MNIST dataset.
-
-For a detailed guide on each module and its purpose in the overall project, check out the individual Wiki pages linked above.
-
-Happy coding!
-
+1. [What is MNIST?](mnist.md): A brief introduction to the MNIST dataset.
