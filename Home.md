@@ -12,3 +12,4 @@ In this project, we tackle the challenging task of digit recognition using neura
 2.  [How we Read MNIST?](https://github.com/CS1103/MNISTplusplus/wiki/reader): A detailed explanation of how we read the MNIST dataset.
 3. [How we Process the Images?](https://github.com/CS1103/MNISTplusplus/wiki/digit): A detailed explanation of how we process the images.
 4. [All are matrices](https://github.com/CS1103/MNISTplusplus/wiki/matrix): C++ implementation of matrices.
+5. [Neural Network Implementation](
