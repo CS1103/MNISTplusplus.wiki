@@ -16,4 +16,4 @@ In this project, we tackle the challenging task of digit recognition using neura
 
 ## Web Version
 
-If you wanna the web version of this project, please visit our [Web Experiencie](https://github.com/CS1103/MNISTplusplus/wiki/web)
+If you wanna the web version of this project, please visit our [Web Doc](https://github.com/CS1103/MNISTplusplus/wiki/web)
