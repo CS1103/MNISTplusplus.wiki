@@ -18,6 +18,9 @@ Each image in the MNIST dataset is a 28x28 grayscale image. The pixels are repre
 
 The labels are encoded as integers corresponding to the digit the image represents. For example, this case means that the associated image represents the digit 7.
 
+The specific formats and structures of the dataset is shown below:
+![data_structures](./dataset_structure.jpeg)
+Extracted from the oficial [MNIST dataset page](https://yann.lecun.com/exdb/)
 ## The Records
 
 Reading MNIST data files has become a challenge among artificial intelligence enthusiasts to see who can achieve the highest level of efficiency in digit detection and the lowest error percentage.
